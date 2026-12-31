@@ -24,4 +24,4 @@ Prototipe sistem pemantauan lingkungan gudang penyimpanan obat dan otomasi sirku
 | **MicroSD - MISO** | `GPIO 19` | Master In Slave Out (SPI) |
 
 ## Skema Rangkaian
-![Skema Rangkaian Smart Warehouse](docs/skema_rangkaian.jpg)
+![Skema Rangkaian Smart Warehouse](docs/skema_rangkaian.jpeg)
